@@ -2,7 +2,7 @@
 
 **Question:** Why is a B2B sales team's win rate falling, and what should it do next?
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](dashboard.png)
 
 ## Key findings (8,800 opportunities, 2017)
 - **Win rate fell every quarter:** 61.7% → 61.4% → 60.3% (Q2–Q4). Q4 won revenue was down 6% ($180K).
