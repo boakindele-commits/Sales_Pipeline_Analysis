@@ -26,4 +26,4 @@ Excel · COUNTIFS · pivot tables · data validation filters · data cleaning ·
 
 **File:** `sales_pipeline_analysis.xlsx` (click the file, then **Download raw file** to open it in Excel)
 
-**Data:** [dataset name and source, e.g. Maven Analytics]
+**Data:** Sales Pipeline dataset, Maven Analytics (Data Playground)
